@@ -1,3 +1,5 @@
+![Portada animada de Guillermo Damiani](./portada.gif)
+
 **Diseño y desarrollo sitios web y aplicaciones.** Estudio la Tecnicatura en Programación en la Universidad Tecnológica Nacional, en Villa María, Córdoba, Argentina.
 
 <a href="https://www.instagram.com/guille_damiani/"><img src="./instagram.png" width="20" height="20" align="absmiddle" alt=""> Contacto por Instagram</a>
