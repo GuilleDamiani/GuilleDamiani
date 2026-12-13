@@ -1,4 +1,4 @@
-![Portada animada de Guillermo Damiani](./portada.gif)
+![Portada animada de Guillermo Damiani](./portada.webp)
 
 **Diseño y desarrollo sitios web y aplicaciones.** Estudio la Tecnicatura en Programación en la Universidad Tecnológica Nacional, en Villa María, Córdoba, Argentina.
 
