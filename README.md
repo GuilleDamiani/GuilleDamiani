@@ -3,8 +3,8 @@
 **Diseño y desarrollo sitios web y aplicaciones.** Estudio la Tecnicatura en Programación en la Universidad Tecnológica Nacional, en Villa María, Córdoba, Argentina.
 
 <a href="https://www.instagram.com/guille_damiani/"><img src="./instagram.png" width="20" height="20" align="absmiddle" alt=""> Contactarme por Instagram</a>
-<a href="https://wa.me/5493534205210"><img src="./whatsapp.png" width="20" height="20" align="absmiddle" alt=""> Contacto por WhatsApp</a>
-<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=guillermodamiani555%40gmail.com"><img src="./gmail.png" width="20" height="20" align="absmiddle" alt=""> Contacto por Gmail</a>
+<a href="https://wa.me/5493534205210"><img src="./whatsapp.png" width="20" height="20" align="absmiddle" alt=""> Contactarme por WhatsApp</a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=guillermodamiani555%40gmail.com"><img src="./gmail.png" width="20" height="20" align="absmiddle" alt=""> Contactarme por Gmail</a>
 
 ## Proyectos
 
