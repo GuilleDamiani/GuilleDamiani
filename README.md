@@ -1,6 +1,6 @@
-![Guillermo Damiani. Diseñador de Aplicaciones y Páginas Web. Futuro Programador Full Stack. Vistas de EMEPE Distribuciones, Escandriolo & Arce y DnD Amigos.](./portada.gif)
+**Diseño y desarrollo sitios web y aplicaciones.** Estudio la Tecnicatura en Programación en la Universidad Tecnológica Nacional, en Villa María, Córdoba, Argentina.
 
-[![](./instagram.png) Contacto por Instagram](https://www.instagram.com/guille_damiani/)
+<a href="https://www.instagram.com/guille_damiani/"><img src="./instagram.png" width="20" height="20" align="absmiddle" alt=""> Contacto por Instagram</a>
 
 ## Proyectos
 
