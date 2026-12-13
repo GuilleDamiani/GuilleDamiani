@@ -2,7 +2,7 @@
 
 **Diseño y desarrollo sitios web y aplicaciones.** Estudio la Tecnicatura en Programación en la Universidad Tecnológica Nacional, en Villa María, Córdoba, Argentina.
 
-**[Ver mi portafolio](https://guilledamiani.github.io/)** · [Contacto por Instagram](https://www.instagram.com/guille_damiani/)
+**[Ver mi portafolio](https://guilledamiani.github.io/GuilleDamiani)** · [Contacto por Instagram](https://www.instagram.com/guille_damiani/)
 
 ## Proyectos
 
